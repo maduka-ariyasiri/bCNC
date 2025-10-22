@@ -77,6 +77,12 @@ import tkinter.messagebox as messagebox
 
 import tkExtra
 
+try:
+    _  # type: ignore[name-defined]
+except NameError:
+    def _(s: str) -> str:
+        return s
+
 __author__ = "Vasilis Vlachoudis"
 __email__ = "Vasilis.Vlachoudis@cern.ch"
 

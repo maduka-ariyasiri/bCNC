@@ -24,6 +24,8 @@ import rexx
 import Utils
 from CNC import CNC, MSG, UPDATE, WAIT, GCode
 
+Utils.loadConfiguration()
+
 __author__ = "Vasilis Vlachoudis"
 __email__ = "vvlachoudis@gmail.com"
 
