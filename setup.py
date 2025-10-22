@@ -13,8 +13,8 @@ with open("README.md") as fh:
     long_description = fh.read()
 
 setup(
-    name="bCNC",
-    version="0.9.16",
+    name="eswin-bcnc",
+    version="0.9.17.0",
     license="GPLv2",
     description="Swiss army knife for all your CNC/g-code needs",
     long_description=long_description,
