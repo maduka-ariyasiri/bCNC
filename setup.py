@@ -14,7 +14,7 @@ with open("README.md") as fh:
 
 setup(
     name="eswin-bcnc",
-    version="0.9.17.0",
+    version="0.9.17.0rc1",
     license="GPLv2",
     description="Swiss army knife for all your CNC/g-code needs",
     long_description=long_description,
@@ -32,15 +32,11 @@ setup(
         #   (it can be installed, but does not work)
         "pyserial ; sys_platform != 'win32'",
         "pyserial<=3.0.1 ; sys_platform == 'win32'",
+        "opencv-python==4.12.0.88 ; sys_platform == 'win32'",
         "numpy>=1.12",
         "svgelements>=1,<2",
         "shxparser>=0.0.2",
         "Pillow>=4.0",
-        # Note there are no PyPI OpenCV packages for ARM
-        # (Raspberry PI, Orange PI, etc...)
-        "opencv-python==4.5.5.64 ; "
-        + "(\"arm\" not in platform_machine) and "
-        + "(\"aarch64\" not in platform_machine)",
 	"tkinter-gl>=1.0"
     ],
     entry_points={

@@ -58,8 +58,8 @@ except Exception:
 
 __author__ = "Vasilis Vlachoudis"
 __email__ = "vvlachoudis@gmail.com"
-__version__ = "0.9.16"
-__date__ = "24 June 2022"
+__version__ = "0.9.17eswin-bcnc"
+__date__ = "28 Oct 2025"
 __prg__ = "bCNC"
 
 
