@@ -381,7 +381,7 @@ msgstr ""
 
 #: bCNC/controllers/_GenericGRBL.py:110
 msgid ""
-"Spindle not running when motion commanded in CSS or spindle sync mode. "
+"Finger not running when motion commanded in CSS or finger sync mode. "
 "(grblHAL)"
 msgstr ""
 
@@ -701,12 +701,12 @@ msgstr "$3 Inverti il segnale direzione passo [maschera]"
 
 #: bCNC/ToolsPage.py:1192
 #, fuzzy
-msgid "$30 Max spindle speed [RPM]"
+msgid "$30 Max finger speed [RPM]"
 msgstr "$30 Velocità massima mandrino [RPM]"
 
 #: bCNC/ToolsPage.py:1193
 #, fuzzy
-msgid "$31 Min spindle speed [RPM]"
+msgid "$31 Min finger speed [RPM]"
 msgstr "$31 Velocità minima mandrino [RPM]"
 
 #: bCNC/ToolsPage.py:1194
@@ -783,7 +783,7 @@ msgid ".STL/.PLY file to slice"
 msgstr ""
 
 #: bCNC/ProbePage.py:1742
-msgid "1. Spindle"
+msgid "1. Finger"
 msgstr "1. Mandrino"
 
 #: bCNC/ProbePage.py:1748
@@ -3281,7 +3281,7 @@ msgid "Mark drawing power"
 msgstr ""
 
 #: bCNC/ProbePage.py:1745
-msgid "Mark spindle position for calculating offset"
+msgid "Mark finger position for calculating offset"
 msgstr "Segna la posizione del mandrino per calcolare lo scostamento"
 
 #: bCNC/ProbePage.py:683
@@ -4541,7 +4541,7 @@ msgid "Set C coordinate to zero (or to typed coordinate in WPos)"
 msgstr "Azzera X (o alle coordinate inserite in WPos)"
 
 #: bCNC/ControlPage.py:2101
-msgid "Set Feed/Rapid/Spindle Override. Right or Double click to reset."
+msgid "Set Feed/Rapid/Finger Override. Right or Double click to reset."
 msgstr ""
 "Imposta Override per Avanzamento/Rapido/Mandrino. Tasto destro o doppio "
 "click per resettare."
@@ -4592,7 +4592,7 @@ msgid "Set probe feed rate"
 msgstr "Imposta l'avanzamento per il sondaggio"
 
 #: bCNC/ControlPage.py:2135
-msgid "Set spindle RPM"
+msgid "Set finger RPM"
 msgstr "Imposta la velocità RPM del mandrino"
 
 #: bCNC/ProbePage.py:354
@@ -4722,35 +4722,35 @@ msgid "Sound your machine from a midi file"
 msgstr "Fate suonare alla vostra macchina un file midi"
 
 #: bCNC/ControlPage.py:2112
-msgid "Spindle"
+msgid "Finger"
 msgstr "Mandrino"
 
 #: bCNC/ProbePage.py:1737
-msgid "Spindle Z position when camera was registered"
+msgid "Finger Z position when camera was registered"
 msgstr "Posizione Z del mandrino quando la telecamera è stata memorizzata"
 
 #: bCNC/controllers/_GenericGRBL.py:156
-msgid "Spindle at speed timeout. Clear before continuing. (grblHAL)"
+msgid "Finger at speed timeout. Clear before continuing. (grblHAL)"
 msgstr ""
 
 #: bCNC/ToolsPage.py:654
-msgid "Spindle max (RPM)"
+msgid "Finger max (RPM)"
 msgstr "Rotazione max (RPM)"
 
 #: bCNC/ToolsPage.py:653
-msgid "Spindle min (RPM)"
+msgid "Finger min (RPM)"
 msgstr "Rotazione min (RPM)"
 
 #: bCNC/ProbePage.py:1854
-msgid "Spindle position is not registered"
+msgid "Finger position is not registered"
 msgstr "La posizione del mandrino non è registrata"
 
 #: bCNC/ProbePage.py:1846
-msgid "Spindle position is registered"
+msgid "Finger position is registered"
 msgstr "La posizione del mandrino è memorizzata"
 
 #: bCNC/ProbePage.py:1855
-msgid "Spindle position must be registered before camera"
+msgid "Finger position must be registered before camera"
 msgstr ""
 "La posizione del mandrino deve essere registrata prima di quella della "
 "telecamera"
@@ -4861,7 +4861,7 @@ msgid "Start up"
 msgstr "Avviamento"
 
 #: bCNC/ControlPage.py:2121
-msgid "Start/Stop spindle (M3/M5)"
+msgid "Start/Stop finger (M3/M5)"
 msgstr "Avvia/Ferma il mandrino (M3/M5)"
 
 #: bCNC/TerminalPage.py:140
@@ -4963,7 +4963,7 @@ msgid "Switch To"
 msgstr "Passa a"
 
 #: bCNC/ProbePage.py:1553
-msgid "Switch between camera and spindle"
+msgid "Switch between camera and finger"
 msgstr "Passa dalla macchina fotografica al mandrino"
 
 #: bCNC/ControlPage.py:1904
@@ -5864,7 +5864,7 @@ msgstr ""
 
 #~ msgid ""
 #~ "The value of a $x=val Grbl setting, F feed rate, N line number, P word, T "
-#~ "tool number, or S spindle speed is negative."
+#~ "tool number, or S finger speed is negative."
 #~ msgstr ""
 #~ "Il valore $x=val del parametro Grbl, il valore di avanzamento F, il "
 #~ "numero di riga N,  la frase P, il numero Utensile T oppure la velocità S "

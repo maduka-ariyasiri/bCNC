@@ -293,7 +293,7 @@ msgstr ""
 
 #: bCNC/controllers/_GenericGRBL.py:110
 msgid ""
-"Spindle not running when motion commanded in CSS or spindle sync mode. "
+"Finger not running when motion commanded in CSS or finger sync mode. "
 "(grblHAL)"
 msgstr ""
 
@@ -563,11 +563,11 @@ msgid "$3 Direction port invert [mask]"
 msgstr ""
 
 #: bCNC/ToolsPage.py:1192
-msgid "$30 Max spindle speed [RPM]"
+msgid "$30 Max finger speed [RPM]"
 msgstr ""
 
 #: bCNC/ToolsPage.py:1193
-msgid "$31 Min spindle speed [RPM]"
+msgid "$31 Min finger speed [RPM]"
 msgstr ""
 
 #: bCNC/ToolsPage.py:1194
@@ -635,7 +635,7 @@ msgid ".STL/.PLY file to slice"
 msgstr ""
 
 #: bCNC/ProbePage.py:1742
-msgid "1. Spindle"
+msgid "1. Finger"
 msgstr ""
 
 #: bCNC/ProbePage.py:1748
@@ -2976,7 +2976,7 @@ msgid "Mark drawing power"
 msgstr ""
 
 #: bCNC/ProbePage.py:1745
-msgid "Mark spindle position for calculating offset"
+msgid "Mark Finger position for calculating offset"
 msgstr ""
 
 #: bCNC/ProbePage.py:683
@@ -4154,7 +4154,7 @@ msgid "Set C coordinate to zero (or to typed coordinate in WPos)"
 msgstr ""
 
 #: bCNC/ControlPage.py:2101
-msgid "Set Feed/Rapid/Spindle Override. Right or Double click to reset."
+msgid "Set Feed/Rapid/Finger Override. Right or Double click to reset."
 msgstr ""
 
 #: bCNC/ControlPage.py:436
@@ -4202,7 +4202,7 @@ msgid "Set probe feed rate"
 msgstr ""
 
 #: bCNC/ControlPage.py:2135
-msgid "Set spindle RPM"
+msgid "Set finger RPM"
 msgstr ""
 
 #: bCNC/ProbePage.py:354
@@ -4326,35 +4326,35 @@ msgid "Sound your machine from a midi file"
 msgstr ""
 
 #: bCNC/ControlPage.py:2112
-msgid "Spindle"
+msgid "Finger"
 msgstr ""
 
 #: bCNC/ProbePage.py:1737
-msgid "Spindle Z position when camera was registered"
+msgid "Finger Z position when camera was registered"
 msgstr ""
 
 #: bCNC/controllers/_GenericGRBL.py:156
-msgid "Spindle at speed timeout. Clear before continuing. (grblHAL)"
+msgid "Finger at speed timeout. Clear before continuing. (grblHAL)"
 msgstr ""
 
 #: bCNC/ToolsPage.py:654
-msgid "Spindle max (RPM)"
+msgid "Finger max (RPM)"
 msgstr ""
 
 #: bCNC/ToolsPage.py:653
-msgid "Spindle min (RPM)"
+msgid "Finger min (RPM)"
 msgstr ""
 
 #: bCNC/ProbePage.py:1854
-msgid "Spindle position is not registered"
+msgid "Finger position is not registered"
 msgstr ""
 
 #: bCNC/ProbePage.py:1846
-msgid "Spindle position is registered"
+msgid "Finger position is registered"
 msgstr ""
 
 #: bCNC/ProbePage.py:1855
-msgid "Spindle position must be registered before camera"
+msgid "Finger position must be registered before camera"
 msgstr ""
 
 #: bCNC/plugins/spiral.py:18
@@ -4450,7 +4450,7 @@ msgid "Start up"
 msgstr ""
 
 #: bCNC/ControlPage.py:2121
-msgid "Start/Stop spindle (M3/M5)"
+msgid "Start/Stop finger (M3/M5)"
 msgstr ""
 
 #: bCNC/TerminalPage.py:140
@@ -4542,7 +4542,7 @@ msgid "Switch To"
 msgstr ""
 
 #: bCNC/ProbePage.py:1553
-msgid "Switch between camera and spindle"
+msgid "Switch between camera and Finger"
 msgstr ""
 
 #: bCNC/ControlPage.py:1904

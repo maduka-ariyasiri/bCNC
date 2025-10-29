@@ -1541,7 +1541,7 @@ class CameraGroup(CNCRibbon.ButtonGroup):
             row=row, column=col, rowspan=3, padx=5, pady=0, sticky=NSEW
         )
         tkExtra.Balloon.set(self.switchButton,
-                            _("Switch between camera and spindle"))
+                            _("Switch between camera and finger"))
 
         # ---
         col, row = 1, 0
@@ -1725,15 +1725,15 @@ class CameraFrame(CNCRibbon.PageFrame):
         self.z.bind("<KP_Enter>", self.updateValues)
         self.z.bind("<FocusOut>", self.updateValues)
         tkExtra.Balloon.set(
-            self.z, _("Spindle Z position when camera was registered"))
+            self.z, _("Finger Z position when camera was registered"))
 
         row += 1
         Label(lframe, text=_("Register:")).grid(row=row, column=0, sticky=E)
         b = Button(
-            lframe, text=_("1. Spindle"), command=self.registerSpindle, padx=1, pady=1
+            lframe, text=_("1. Finger"), command=self.registerSpindle, padx=1, pady=1
         )
         tkExtra.Balloon.set(
-            b, _("Mark spindle position for calculating offset"))
+            b, _("Mark finger position for calculating offset"))
         b.grid(row=row, column=1, sticky=EW)
         b = Button(
             lframe, text=_("2. Camera"),
@@ -1834,7 +1834,7 @@ class CameraFrame(CNCRibbon.PageFrame):
         self.spindleX = CNC.vars["wx"]
         self.spindleY = CNC.vars["wy"]
         self.event_generate(
-            "<<Status>>", data=_("Spindle position is registered"))
+            "<<Status>>", data=_("Finger position is registered"))
 
     # -----------------------------------------------------------------------
     # Register camera position
@@ -1842,8 +1842,8 @@ class CameraFrame(CNCRibbon.PageFrame):
     def registerCamera(self):
         if self.spindleX is None:
             messagebox.showwarning(
-                _("Spindle position is not registered"),
-                _("Spindle position must be registered before camera"),
+                _("Finger position is not registered"),
+                _("Finger position must be registered before camera"),
                 parent=self,
             )
             return
