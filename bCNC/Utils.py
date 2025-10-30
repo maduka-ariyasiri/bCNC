@@ -58,7 +58,7 @@ except Exception:
 
 __author__ = "Vasilis Vlachoudis"
 __email__ = "vvlachoudis@gmail.com"
-__version__ = "0.9.17eswin-bcnc"
+__version__ = "0.9.17"
 __date__ = "28 Oct 2025"
 __prg__ = "bCNC"
 
@@ -69,7 +69,7 @@ __platform_fingerprint__ = "({} py{}.{}.{})".format(
     sys.version_info.minor,
     sys.version_info.micro,
 )
-__title__ = f"{__prg__} {__version__} {__platform_fingerprint__}"
+__title__ = f"ESWIN bCNC {__version__} {__platform_fingerprint__}"
 
 __prg__ = "bCNC"
 prgpath = os.path.abspath(os.path.dirname(__file__))

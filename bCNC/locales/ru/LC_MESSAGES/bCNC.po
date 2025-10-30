@@ -420,7 +420,7 @@ msgstr ""
 
 #: bCNC/controllers/_GenericGRBL.py:110
 msgid ""
-"Finger not running when motion commanded in CSS or finger sync mode. "
+"Tool not running when motion commanded in CSS or tool sync mode. "
 "(grblHAL)"
 msgstr ""
 "Шпиндель не вращается по команде движения CSS или находится в режиме"
@@ -750,11 +750,11 @@ msgid "$3 Direction port invert [mask]"
 msgstr "$3 Инверсия направления двигателя [маска]"
 
 #: bCNC/ToolsPage.py:1192
-msgid "$30 Max finger speed [RPM]"
+msgid "$30 Max tool speed [RPM]"
 msgstr "$30 Макс. скорость шпинделя [об/мин]"
 
 #: bCNC/ToolsPage.py:1193
-msgid "$31 Min finger speed [RPM]"
+msgid "$31 Min tool speed [RPM]"
 msgstr "$31 Мин. скорость шпинделя [об/мин]"
 
 #: bCNC/ToolsPage.py:1194
@@ -825,7 +825,7 @@ msgid ".STL/.PLY file to slice"
 msgstr "Нарезаемый файл .STL/.PLY"
 
 #: bCNC/ProbePage.py:1742
-msgid "1. Finger"
+msgid "1. Tool"
 msgstr "1. Шпиндель"
 
 #: bCNC/ProbePage.py:1748
@@ -1503,7 +1503,7 @@ msgid "Create a variable feed path based upon image brightness"
 msgstr "Создание траектории с переменной подачей по яркости изображения"
 
 #: bCNC/plugins/box.py:393
-msgid "Create finger BOX"
+msgid "Create tool BOX"
 msgstr "Создание фингербокса"
 
 #: bCNC/plugins/halftone.py:29
@@ -2392,7 +2392,7 @@ msgid "Generate a bowl cavity"
 msgstr "Создание выемки для миски"
 
 #: bCNC/plugins/box.py:339
-msgid "Generate a finger box"
+msgid "Generate a tool box"
 msgstr "Создание фингербокса"
 
 #: bCNC/plugins/endmilloffset.py:430
@@ -3258,7 +3258,7 @@ msgid "Mark drawing power"
 msgstr "Мощность для нанесения отметки"
 
 #: bCNC/ProbePage.py:1745
-msgid "Mark finger position for calculating offset"
+msgid "Mark tool position for calculating offset"
 msgstr "Взять позицию шпинделя для вычисления смещения"
 
 #: bCNC/ProbePage.py:683
@@ -4486,7 +4486,7 @@ msgstr ""
 "Установить координату C в ноль (или в координату, введенную в Раб.Поз.)"
 
 #: bCNC/ControlPage.py:2101
-msgid "Set Feed/Rapid/Finger Override. Right or Double click to reset."
+msgid "Set Feed/Rapid/Tool Override. Right or Double click to reset."
 msgstr ""
 "Задайте корректировку для Подачи/Быстрого перемещения/Шпинделя. "
 "Щёлкните один раз правой или дважды левой клавишей мыши для сброса."
@@ -4540,7 +4540,7 @@ msgid "Set probe feed rate"
 msgstr "Установить скорость подачи для пробы"
 
 #: bCNC/ControlPage.py:2135
-msgid "Set finger RPM"
+msgid "Set tool RPM"
 msgstr "Установить скорость вращения шпинделя (об/мин)"
 
 #: bCNC/ProbePage.py:354
@@ -4669,37 +4669,37 @@ msgid "Sound your machine from a midi file"
 msgstr "Воспроизведение MIDI файла средствами станка"
 
 #: bCNC/ControlPage.py:2112
-msgid "Finger"
+msgid "Tool"
 msgstr "Шпиндель"
 
 #: bCNC/ProbePage.py:1737
-msgid "Finger Z position when camera was registered"
+msgid "Tool Z position when camera was registered"
 msgstr "Позиция Z шпинделя в случае подключения камеры"
 
 #: bCNC/controllers/_GenericGRBL.py:156
-msgid "Finger at speed timeout. Clear before continuing. (grblHAL)"
+msgid "Tool at speed timeout. Clear before continuing. (grblHAL)"
 msgstr ""
 "Максимальное время работы шпинделя на скорости. Сбросьте перед продолжением"
 " работы. (grblHAL)"
 
 #: bCNC/ToolsPage.py:654
-msgid "Finger max (RPM)"
+msgid "Tool max (RPM)"
 msgstr "Макс. шпинделя (об/мин)"
 
 #: bCNC/ToolsPage.py:653
-msgid "Finger min (RPM)"
+msgid "Tool min (RPM)"
 msgstr "Мин. шпинделя (об/мин)"
 
 #: bCNC/ProbePage.py:1854
-msgid "Finger position is not registered"
+msgid "Tool position is not registered"
 msgstr "Позиция шпинделя не получена"
 
 #: bCNC/ProbePage.py:1846
-msgid "Finger position is registered"
+msgid "Tool position is registered"
 msgstr "Позиция шпинделя получена"
 
 #: bCNC/ProbePage.py:1855
-msgid "Finger position must be registered before camera"
+msgid "Tool position must be registered before camera"
 msgstr "Позиция шпинделя должна быть получена до позиции камеры"
 
 #: bCNC/plugins/spiral.py:18
@@ -4804,7 +4804,7 @@ msgid "Start up"
 msgstr "При запуске"
 
 #: bCNC/ControlPage.py:2121
-msgid "Start/Stop finger (M3/M5)"
+msgid "Start/Stop tool (M3/M5)"
 msgstr "Пуск/Стоп шпинделя (M3/M5)"
 
 #: bCNC/TerminalPage.py:140
@@ -4901,7 +4901,7 @@ msgid "Switch To"
 msgstr "Переключить на"
 
 #: bCNC/ProbePage.py:1553
-msgid "Switch between camera and finger"
+msgid "Switch between camera and tool"
 msgstr "Переключение между камерой и шпинделем"
 
 #: bCNC/ControlPage.py:1904
@@ -5790,7 +5790,7 @@ msgstr "смещение по z"
 
 #~ msgid ""
 #~ "The value of a $x=val Grbl setting, F feed rate, N line number, P word, T "
-#~ "tool number, or S finger speed is negative."
+#~ "tool number, or S tool speed is negative."
 #~ msgstr ""
 #~ "Значение $x=val настроек Grbl, F подачи, N строки, P команды, T номера "
 #~ "инструмента, или S скорости шпинделя отрицательное."

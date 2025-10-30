@@ -152,7 +152,7 @@ class Application(Tk, Sender):
 
         photo = PhotoImage(file=f"{Utils.prgpath}/bCNC.png")
         self.iconphoto(True, photo)
-        self.title(f"{Utils.__prg__} {__version__} {__platform_fingerprint__}")
+        self.title(f"ESWIN bCNC {__version__} {__platform_fingerprint__}")
         self.widgets = []
 
         # Global variables
@@ -2277,7 +2277,7 @@ class Application(Tk, Sender):
         self.gcode.headerFooter()
         self.editor.fill()
         self.draw()
-        self.title(f"{Utils.__prg__} {__version__} {__platform_fingerprint__}")
+        self.title(f"ESWIN bCNC {__version__} {__platform_fingerprint__}")
 
     # -----------------------------------------------------------------------
     # load dialog
@@ -2394,7 +2394,7 @@ class Application(Tk, Sender):
         else:
             self.setStatus(_("'{}' loaded").format(filename))
         self.title(
-            f"{Utils.__prg__} {__version__}: {self.gcode.filename} "
+            f"ESWIN bCNC {__version__}: {self.gcode.filename} "
             + f"{__platform_fingerprint__}"
         )
 
@@ -2403,7 +2403,7 @@ class Application(Tk, Sender):
         Sender.save(self, filename)
         self.setStatus(_("'{}' saved").format(filename))
         self.title(
-            f"{Utils.__prg__} {__version__}: {self.gcode.filename} "
+            f"ESWIN bCNC {__version__}: {self.gcode.filename} "
             + f"{__platform_fingerprint__}"
         )
 

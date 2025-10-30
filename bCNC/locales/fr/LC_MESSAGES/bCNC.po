@@ -383,7 +383,7 @@ msgstr ""
 
 #: bCNC/controllers/_GenericGRBL.py:110
 msgid ""
-"Finger not running when motion commanded in CSS or finger sync mode. "
+"Tool not running when motion commanded in CSS or tool sync mode. "
 "(grblHAL)"
 msgstr ""
 
@@ -678,11 +678,11 @@ msgid "$3 Direction port invert [mask]"
 msgstr "$3 Inversion du port pour la direction [mask]"
 
 #: bCNC/ToolsPage.py:1192
-msgid "$30 Max finger speed [RPM]"
+msgid "$30 Max tool speed [RPM]"
 msgstr "$30 Vitesse maxi de rotation [RPM]"
 
 #: bCNC/ToolsPage.py:1193
-msgid "$31 Min finger speed [RPM]"
+msgid "$31 Min tool speed [RPM]"
 msgstr "$31 Vitesse mini de rotation [RPM]"
 
 #: bCNC/ToolsPage.py:1194
@@ -756,7 +756,7 @@ msgid ".STL/.PLY file to slice"
 msgstr ""
 
 #: bCNC/ProbePage.py:1742
-msgid "1. Finger"
+msgid "1. Tool"
 msgstr "1. Broche"
 
 #: bCNC/ProbePage.py:1748
@@ -1445,7 +1445,7 @@ msgstr ""
 "Créer parcours à vitesse variable en s'appuyant sur l'intensité de l'image"
 
 #: bCNC/plugins/box.py:393
-msgid "Create finger BOX"
+msgid "Create tool BOX"
 msgstr "Créer une boîte assemblée par aboutage"
 
 #: bCNC/plugins/halftone.py:29
@@ -2352,7 +2352,7 @@ msgid "Generate a bowl cavity"
 msgstr "Générer une cuvette"
 
 #: bCNC/plugins/box.py:339
-msgid "Generate a finger box"
+msgid "Generate a tool box"
 msgstr "Générer une boîte à dents d'assemblage"
 
 #: bCNC/plugins/endmilloffset.py:430
@@ -3243,7 +3243,7 @@ msgid "Mark drawing power"
 msgstr ""
 
 #: bCNC/ProbePage.py:1745
-msgid "Mark finger position for calculating offset"
+msgid "Mark tool position for calculating offset"
 msgstr "Pointer la position de la broche pour le calcul du décalage"
 
 #: bCNC/ProbePage.py:683
@@ -4505,7 +4505,7 @@ msgid "Set C coordinate to zero (or to typed coordinate in WPos)"
 msgstr "Met les coordonnées X à zéro (ou aux coordonnées saisies dans WPos)"
 
 #: bCNC/ControlPage.py:2101
-msgid "Set Feed/Rapid/Finger Override. Right or Double click to reset."
+msgid "Set Feed/Rapid/Tool Override. Right or Double click to reset."
 msgstr ""
 "Régler forçage Avancement/Rapidité/Rotation. Droit ou double-clic pour ré-"
 "initialiser."
@@ -4559,7 +4559,7 @@ msgid "Set probe feed rate"
 msgstr "Régler la vitesse d'avancement de la sonde"
 
 #: bCNC/ControlPage.py:2135
-msgid "Set finger RPM"
+msgid "Set tool RPM"
 msgstr "Fixer la rotation RPM de la broche"
 
 #: bCNC/ProbePage.py:354
@@ -4688,35 +4688,35 @@ msgid "Sound your machine from a midi file"
 msgstr "Faire sonner votre machine à partir d'un fichier midi"
 
 #: bCNC/ControlPage.py:2112
-msgid "Finger"
+msgid "Tool"
 msgstr "Broche"
 
 #: bCNC/ProbePage.py:1737
-msgid "Finger Z position when camera was registered"
+msgid "Tool Z position when camera was registered"
 msgstr "Position Z de la broche quand la caméra a été enregistrée"
 
 #: bCNC/controllers/_GenericGRBL.py:156
-msgid "Finger at speed timeout. Clear before continuing. (grblHAL)"
+msgid "Tool at speed timeout. Clear before continuing. (grblHAL)"
 msgstr ""
 
 #: bCNC/ToolsPage.py:654
-msgid "Finger max (RPM)"
+msgid "Tool max (RPM)"
 msgstr "Rotation max (RPM)"
 
 #: bCNC/ToolsPage.py:653
-msgid "Finger min (RPM)"
+msgid "Tool min (RPM)"
 msgstr "Rotation min (RPM)"
 
 #: bCNC/ProbePage.py:1854
-msgid "Finger position is not registered"
+msgid "Tool position is not registered"
 msgstr "Position de la broche non enregistrée"
 
 #: bCNC/ProbePage.py:1846
-msgid "Finger position is registered"
+msgid "Tool position is registered"
 msgstr "Position de la broche enregistrée"
 
 #: bCNC/ProbePage.py:1855
-msgid "Finger position must be registered before camera"
+msgid "Tool position must be registered before camera"
 msgstr "La position de la broche doit être enregistrée avant la caméra"
 
 #: bCNC/plugins/spiral.py:18
@@ -4825,7 +4825,7 @@ msgid "Start up"
 msgstr "Démarrage"
 
 #: bCNC/ControlPage.py:2121
-msgid "Start/Stop finger (M3/M5)"
+msgid "Start/Stop tool (M3/M5)"
 msgstr "Lancer/Stopper la broche (M3/M5)"
 
 #: bCNC/TerminalPage.py:140
@@ -4927,7 +4927,7 @@ msgid "Switch To"
 msgstr "Basculer Vers"
 
 #: bCNC/ProbePage.py:1553
-msgid "Switch between camera and finger"
+msgid "Switch between camera and tool"
 msgstr "Basculer entre la caméra et la broche"
 
 #: bCNC/ControlPage.py:1904
@@ -5830,7 +5830,7 @@ msgstr ""
 
 #~ msgid ""
 #~ "The value of a $x=val Grbl setting, F feed rate, N line number, P word, T "
-#~ "tool number, or S finger speed is negative."
+#~ "tool number, or S tool speed is negative."
 #~ msgstr ""
 #~ "La valeur $x=val du paramètre Grbl, le taux d'avance F, le numéro de "
 #~ "ligne N,  le mot P, le numéro d'outil T ou la vitesse S de la fraiseuse "

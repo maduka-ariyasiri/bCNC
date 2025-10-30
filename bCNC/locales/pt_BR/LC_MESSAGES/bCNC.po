@@ -374,7 +374,7 @@ msgstr ""
 
 #: bCNC/controllers/_GenericGRBL.py:110
 msgid ""
-"Finger not running when motion commanded in CSS or finger sync mode. "
+"Tool not running when motion commanded in CSS or tool sync mode. "
 "(grblHAL)"
 msgstr ""
 
@@ -671,11 +671,11 @@ msgid "$3 Direction port invert [mask]"
 msgstr "$23 Porta de direção invertida [mask]"
 
 #: bCNC/ToolsPage.py:1192
-msgid "$30 Max finger speed [RPM]"
+msgid "$30 Max tool speed [RPM]"
 msgstr "$30 Velocidade máxima do mandril [RPM]"
 
 #: bCNC/ToolsPage.py:1193
-msgid "$31 Min finger speed [RPM]"
+msgid "$31 Min tool speed [RPM]"
 msgstr "$31 Velocidade mínima do mandril [RPM]"
 
 #: bCNC/ToolsPage.py:1194
@@ -749,7 +749,7 @@ msgid ".STL/.PLY file to slice"
 msgstr ""
 
 #: bCNC/ProbePage.py:1742
-msgid "1. Finger"
+msgid "1. Tool"
 msgstr "1. Mandril"
 
 #: bCNC/ProbePage.py:1748
@@ -1438,7 +1438,7 @@ msgid "Create a variable feed path based upon image brightness"
 msgstr "Criar um caminho de alimentação variável com base no brilho da imagem"
 
 #: bCNC/plugins/box.py:393
-msgid "Create finger BOX"
+msgid "Create tool BOX"
 msgstr "Criar caixa com dedos"
 
 #: bCNC/plugins/halftone.py:29
@@ -2339,7 +2339,7 @@ msgid "Generate a bowl cavity"
 msgstr "Gerar uma cavidade bacia"
 
 #: bCNC/plugins/box.py:339
-msgid "Generate a finger box"
+msgid "Generate a tool box"
 msgstr "Gerar uma caixa de dedo"
 
 #: bCNC/plugins/endmilloffset.py:430
@@ -3233,7 +3233,7 @@ msgid "Mark drawing power"
 msgstr ""
 
 #: bCNC/ProbePage.py:1745
-msgid "Mark finger position for calculating offset"
+msgid "Mark tool position for calculating offset"
 msgstr "posição do fuso marcação para calcular compensação"
 
 #: bCNC/ProbePage.py:683
@@ -4490,7 +4490,7 @@ msgid "Set C coordinate to zero (or to typed coordinate in WPos)"
 msgstr "Set coordenada X para zero (ou digitado coordenadas no WPOS)"
 
 #: bCNC/ControlPage.py:2101
-msgid "Set Feed/Rapid/Finger Override. Right or Double click to reset."
+msgid "Set Feed/Rapid/Tool Override. Right or Double click to reset."
 msgstr ""
 
 #: bCNC/ControlPage.py:436
@@ -4540,7 +4540,7 @@ msgid "Set probe feed rate"
 msgstr "Ajustar a taxa de avanço de sonda"
 
 #: bCNC/ControlPage.py:2135
-msgid "Set finger RPM"
+msgid "Set tool RPM"
 msgstr "Definir RPM mandril"
 
 #: bCNC/ProbePage.py:354
@@ -4667,35 +4667,35 @@ msgid "Sound your machine from a midi file"
 msgstr "Som sua máquina a partir de um arquivo midi"
 
 #: bCNC/ControlPage.py:2112
-msgid "Finger"
+msgid "Tool"
 msgstr "Mandril"
 
 #: bCNC/ProbePage.py:1737
-msgid "Finger Z position when camera was registered"
+msgid "Tool Z position when camera was registered"
 msgstr "Posição Z do fuso quando a câmera foi registrado"
 
 #: bCNC/controllers/_GenericGRBL.py:156
-msgid "Finger at speed timeout. Clear before continuing. (grblHAL)"
+msgid "Tool at speed timeout. Clear before continuing. (grblHAL)"
 msgstr ""
 
 #: bCNC/ToolsPage.py:654
-msgid "Finger max (RPM)"
+msgid "Tool max (RPM)"
 msgstr "Mandril max (RPM)"
 
 #: bCNC/ToolsPage.py:653
-msgid "Finger min (RPM)"
+msgid "Tool min (RPM)"
 msgstr "Mandril min (RPM)"
 
 #: bCNC/ProbePage.py:1854
-msgid "Finger position is not registered"
+msgid "Tool position is not registered"
 msgstr "Posição do mandril não está registado"
 
 #: bCNC/ProbePage.py:1846
-msgid "Finger position is registered"
+msgid "Tool position is registered"
 msgstr "posição do fuso é registrado"
 
 #: bCNC/ProbePage.py:1855
-msgid "Finger position must be registered before camera"
+msgid "Tool position must be registered before camera"
 msgstr "posição do fuso deve ser registrado antes da câmera"
 
 #: bCNC/plugins/spiral.py:18
@@ -4803,7 +4803,7 @@ msgid "Start up"
 msgstr "Inicie"
 
 #: bCNC/ControlPage.py:2121
-msgid "Start/Stop finger (M3/M5)"
+msgid "Start/Stop tool (M3/M5)"
 msgstr "Ligar/Desligar mandril (M3/M5)"
 
 #: bCNC/TerminalPage.py:140
@@ -4905,8 +4905,8 @@ msgid "Switch To"
 msgstr "Troque para"
 
 #: bCNC/ProbePage.py:1553
-msgid "Switch between camera and finger"
-msgstr "Alternar entre a câmera e o finger"
+msgid "Switch between camera and tool"
+msgstr "Alternar entre a câmera e o tool"
 
 #: bCNC/ControlPage.py:1904
 #, fuzzy
@@ -5808,10 +5808,10 @@ msgstr ""
 
 #~ msgid ""
 #~ "The value of a $x=val Grbl setting, F feed rate, N line number, P word, T "
-#~ "tool number, or S finger speed is negative."
+#~ "tool number, or S tool speed is negative."
 #~ msgstr ""
 #~ "O valor de um $x=val configuração Grbl, F taxa de alimentação, N numero "
-#~ "da linha, P palavra, T numero da ferramenta, ou S finger velocidade é "
+#~ "da linha, P palavra, T numero da ferramenta, ou S tool velocidade é "
 #~ "negativa."
 
 #~ msgid "Homing is disabled when issuing a $H command."

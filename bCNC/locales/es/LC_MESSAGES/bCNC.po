@@ -98,7 +98,7 @@ msgstr ""
 "colisiones. También ocurren cuando Grbl pierde alguna referencia y no puede "
 "garantizar un posicionamiento correcto, o cuando falla un comando de sondeo. "
 "Cuando salta una alarma, Grbl se bloquea completamente y desconecta todo "
-"(motores, motor finger, etc) hasta que el operario lo reinicie. Por "
+"(motores, motor tool, etc) hasta que el operario lo reinicie. Por "
 "seguridad, Grbl permanecerá en modo alarma incluso después del reinicio, lo "
 "que evita que se ejecute nuevo g-code; pero en este caso ya es posible "
 "desactivar manualmente el estado de alarma. Éste procedimiento trata de "
@@ -336,7 +336,7 @@ msgstr ""
 
 #: bCNC/controllers/_GenericGRBL.py:110
 msgid ""
-"Finger not running when motion commanded in CSS or finger sync mode. "
+"Tool not running when motion commanded in CSS or tool sync mode. "
 "(grblHAL)"
 msgstr ""
 
@@ -624,11 +624,11 @@ msgid "$3 Direction port invert [mask]"
 msgstr ""
 
 #: bCNC/ToolsPage.py:1192
-msgid "$30 Max finger speed [RPM]"
+msgid "$30 Max tool speed [RPM]"
 msgstr ""
 
 #: bCNC/ToolsPage.py:1193
-msgid "$31 Min finger speed [RPM]"
+msgid "$31 Min tool speed [RPM]"
 msgstr ""
 
 #: bCNC/ToolsPage.py:1194
@@ -702,7 +702,7 @@ msgstr ""
 
 #: bCNC/ProbePage.py:1742
 #, fuzzy
-msgid "1. Finger"
+msgid "1. Tool"
 msgstr "RPM"
 
 #: bCNC/ProbePage.py:1748
@@ -1414,7 +1414,7 @@ msgstr ""
 "para el pirograbado)"
 
 #: bCNC/plugins/box.py:393
-msgid "Create finger BOX"
+msgid "Create tool BOX"
 msgstr "Crear CAJA ensamblable"
 
 #: bCNC/plugins/halftone.py:29
@@ -2330,7 +2330,7 @@ msgid "Generate a bowl cavity"
 msgstr "Generar una cavidad esférica"
 
 #: bCNC/plugins/box.py:339
-msgid "Generate a finger box"
+msgid "Generate a tool box"
 msgstr "Generar una caja ensamblable"
 
 #: bCNC/plugins/endmilloffset.py:430
@@ -3218,7 +3218,7 @@ msgid "Mark drawing power"
 msgstr ""
 
 #: bCNC/ProbePage.py:1745
-msgid "Mark finger position for calculating offset"
+msgid "Mark tool position for calculating offset"
 msgstr ""
 
 #: bCNC/ProbePage.py:683
@@ -4484,7 +4484,7 @@ msgid "Set C coordinate to zero (or to typed coordinate in WPos)"
 msgstr "Poner a cero la coordenada X (o al valor definido en WPos)"
 
 #: bCNC/ControlPage.py:2101
-msgid "Set Feed/Rapid/Finger Override. Right or Double click to reset."
+msgid "Set Feed/Rapid/Tool Override. Right or Double click to reset."
 msgstr ""
 
 #: bCNC/ControlPage.py:436
@@ -4532,8 +4532,8 @@ msgid "Set probe feed rate"
 msgstr "Definir velocidad de sondeo (feed rate)"
 
 #: bCNC/ControlPage.py:2135
-msgid "Set finger RPM"
-msgstr "Definir la velocidad del motor finger (Revoluciones Por Minuto)"
+msgid "Set tool RPM"
+msgstr "Definir la velocidad del motor tool (Revoluciones Por Minuto)"
 
 #: bCNC/ProbePage.py:354
 msgid "Set tool offset for probing"
@@ -4666,35 +4666,35 @@ msgstr ""
 "audio .MIDI"
 
 #: bCNC/ControlPage.py:2112
-msgid "Finger"
+msgid "Tool"
 msgstr "RPM"
 
 #: bCNC/ProbePage.py:1737
-msgid "Finger Z position when camera was registered"
+msgid "Tool Z position when camera was registered"
 msgstr ""
 
 #: bCNC/controllers/_GenericGRBL.py:156
-msgid "Finger at speed timeout. Clear before continuing. (grblHAL)"
+msgid "Tool at speed timeout. Clear before continuing. (grblHAL)"
 msgstr ""
 
 #: bCNC/ToolsPage.py:654
-msgid "Finger max (RPM)"
-msgstr "Vel. máx. finger (RPM)"
+msgid "Tool max (RPM)"
+msgstr "Vel. máx. tool (RPM)"
 
 #: bCNC/ToolsPage.py:653
-msgid "Finger min (RPM)"
-msgstr "Vel. min. finger (RPM)"
+msgid "Tool min (RPM)"
+msgstr "Vel. min. tool (RPM)"
 
 #: bCNC/ProbePage.py:1854
-msgid "Finger position is not registered"
+msgid "Tool position is not registered"
 msgstr ""
 
 #: bCNC/ProbePage.py:1846
-msgid "Finger position is registered"
+msgid "Tool position is registered"
 msgstr ""
 
 #: bCNC/ProbePage.py:1855
-msgid "Finger position must be registered before camera"
+msgid "Tool position must be registered before camera"
 msgstr ""
 
 #: bCNC/plugins/spiral.py:18
@@ -4801,8 +4801,8 @@ msgid "Start up"
 msgstr "Comando de inicio"
 
 #: bCNC/ControlPage.py:2121
-msgid "Start/Stop finger (M3/M5)"
-msgstr "Encender/Apagar el motor finger (M3/M5)"
+msgid "Start/Stop tool (M3/M5)"
+msgstr "Encender/Apagar el motor tool (M3/M5)"
 
 #: bCNC/TerminalPage.py:140
 msgid "Startup"
@@ -4904,7 +4904,7 @@ msgid "Switch To"
 msgstr ""
 
 #: bCNC/ProbePage.py:1553
-msgid "Switch between camera and finger"
+msgid "Switch between camera and tool"
 msgstr ""
 
 #: bCNC/ControlPage.py:1904

@@ -350,7 +350,7 @@ msgstr "目前, 類比是通過使用大量的短線來近似的。這是這些�
 
 #: bCNC/controllers/_GenericGRBL.py:110
 msgid ""
-"Finger not running when motion commanded in CSS or finger sync mode. "
+"Tool not running when motion commanded in CSS or tool sync mode. "
 "(grblHAL)"
 msgstr ""
 
@@ -648,11 +648,11 @@ msgid "$3 Direction port invert [mask]"
 msgstr "$3 步進方向反轉[mask]"
 
 #: bCNC/ToolsPage.py:1192
-msgid "$30 Max finger speed [RPM]"
+msgid "$30 Max tool speed [RPM]"
 msgstr "$30 最大主軸轉速[RPM]"
 
 #: bCNC/ToolsPage.py:1193
-msgid "$31 Min finger speed [RPM]"
+msgid "$31 Min tool speed [RPM]"
 msgstr "$31 最小主軸轉速[RPM]"
 
 #: bCNC/ToolsPage.py:1194
@@ -726,7 +726,7 @@ msgid ".STL/.PLY file to slice"
 msgstr ".STL/.PLY file to slice"
 
 #: bCNC/ProbePage.py:1742
-msgid "1. Finger"
+msgid "1. Tool"
 msgstr "1.主軸"
 
 #: bCNC/ProbePage.py:1748
@@ -1420,7 +1420,7 @@ msgid "Create a variable feed path based upon image brightness"
 msgstr "基於圖像亮度創建可變進紙路徑"
 
 #: bCNC/plugins/box.py:393
-msgid "Create finger BOX"
+msgid "Create tool BOX"
 msgstr "創造組裝盒"
 
 #: bCNC/plugins/halftone.py:29
@@ -2318,7 +2318,7 @@ msgid "Generate a bowl cavity"
 msgstr "生成圆形凹陷腔"
 
 #: bCNC/plugins/box.py:339
-msgid "Generate a finger box"
+msgid "Generate a tool box"
 msgstr "創建一組裝箱"
 
 #: bCNC/plugins/endmilloffset.py:430
@@ -3185,7 +3185,7 @@ msgid "Mark drawing power"
 msgstr ""
 
 #: bCNC/ProbePage.py:1745
-msgid "Mark finger position for calculating offset"
+msgid "Mark tool position for calculating offset"
 msgstr "標記主軸位置以計算偏移量"
 
 #: bCNC/ProbePage.py:683
@@ -4437,7 +4437,7 @@ msgid "Set C coordinate to zero (or to typed coordinate in WPos)"
 msgstr "將X坐標設置為零(或在WPos中鍵入坐標)"
 
 #: bCNC/ControlPage.py:2101
-msgid "Set Feed/Rapid/Finger Override. Right or Double click to reset."
+msgid "Set Feed/Rapid/Tool Override. Right or Double click to reset."
 msgstr "設置進給/快速/主軸倍率。 右鍵或雙擊重置。"
 
 #: bCNC/ControlPage.py:436
@@ -4485,7 +4485,7 @@ msgid "Set probe feed rate"
 msgstr "設置探針進給速率"
 
 #: bCNC/ControlPage.py:2135
-msgid "Set finger RPM"
+msgid "Set tool RPM"
 msgstr "設置主軸RPM"
 
 #: bCNC/ProbePage.py:354
@@ -4614,36 +4614,36 @@ msgid "Sound your machine from a midi file"
 msgstr "從您的機器發出midi聲音"
 
 #: bCNC/ControlPage.py:2112
-msgid "Finger"
+msgid "Tool"
 msgstr "主軸"
 
 # 1
 #: bCNC/ProbePage.py:1737
-msgid "Finger Z position when camera was registered"
+msgid "Tool Z position when camera was registered"
 msgstr "相機記錄主軸Z位置"
 
 #: bCNC/controllers/_GenericGRBL.py:156
-msgid "Finger at speed timeout. Clear before continuing. (grblHAL)"
+msgid "Tool at speed timeout. Clear before continuing. (grblHAL)"
 msgstr ""
 
 #: bCNC/ToolsPage.py:654
-msgid "Finger max (RPM)"
+msgid "Tool max (RPM)"
 msgstr "主軸最大速度（RPM）"
 
 #: bCNC/ToolsPage.py:653
-msgid "Finger min (RPM)"
+msgid "Tool min (RPM)"
 msgstr "主軸最小速度（RPM）"
 
 #: bCNC/ProbePage.py:1854
-msgid "Finger position is not registered"
+msgid "Tool position is not registered"
 msgstr "主軸位置未被記錄"
 
 #: bCNC/ProbePage.py:1846
-msgid "Finger position is registered"
+msgid "Tool position is registered"
 msgstr "記錄主軸位置"
 
 #: bCNC/ProbePage.py:1855
-msgid "Finger position must be registered before camera"
+msgid "Tool position must be registered before camera"
 msgstr "主軸位置必須在相機前記錄"
 
 #: bCNC/plugins/spiral.py:18
@@ -4751,7 +4751,7 @@ msgid "Start up"
 msgstr "啟動"
 
 #: bCNC/ControlPage.py:2121
-msgid "Start/Stop finger (M3/M5)"
+msgid "Start/Stop tool (M3/M5)"
 msgstr "啟動/停止主軸（M3 / M5）"
 
 #: bCNC/TerminalPage.py:140
@@ -4853,7 +4853,7 @@ msgid "Switch To"
 msgstr "切換到"
 
 #: bCNC/ProbePage.py:1553
-msgid "Switch between camera and finger"
+msgid "Switch between camera and tool"
 msgstr "在相機和主軸之間切換"
 
 #: bCNC/ControlPage.py:1904
