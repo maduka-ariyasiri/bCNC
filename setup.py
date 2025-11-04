@@ -42,6 +42,7 @@ setup(
     entry_points={
         "console_scripts": [
             "ESWIN_bCNC = bCNC.__main__:main",
+            "ESWIN-bCNC = bCNC.__main__:main",
         ]
     },
     classifiers=[
