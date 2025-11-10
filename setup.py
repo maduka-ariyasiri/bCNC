@@ -14,7 +14,7 @@ with open("README.md") as fh:
 
 setup(
     name="eswin-bcnc",
-    version="0.9.17.0rc1",
+    version="0.9.17.0",
     license="GPLv2",
     description="Swiss army knife for all your CNC/g-code needs",
     long_description=long_description,
