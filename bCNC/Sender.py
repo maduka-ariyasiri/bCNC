@@ -26,6 +26,8 @@ from discover import submodules
 from GCode import GCode
 import fileformats
 
+Utils.loadConfiguration()
+
 __author__ = "Vasilis Vlachoudis"
 __email__ = "vvlachoudis@gmail.com"
 
@@ -103,6 +105,8 @@ class Sender:
         self.log = Queue()  # Log queue returned from GRBL
         self.queue = Queue()  # Command queue to be send to GRBL
         self.pendant = Queue()  # Command queue to be executed from Pendant
+        self.cline = []  # length of pipeline commands
+        self.sline = []  # pipeline commands
         self.serial = None
         self.thread = None
 
@@ -645,8 +649,8 @@ class Sender:
         # wait for commands to complete (status change to Idle)
         self.sio_wait = False
         self.sio_status = False  # waiting for status <...> report
-        cline = []  # length of pipeline commands
-        sline = []  # pipeline commands
+        self.cline = []  # length of pipeline commands
+        self.sline = []  # pipeline commands
         tosend = None  # next string to send
         tr = tg = time.time()  # last time a ? or $G was send to grbl
 
@@ -748,14 +752,14 @@ class Sender:
                                         pass
 
                         # Bookkeeping of the buffers
-                        sline.append(tosend)
-                        cline.append(len(tosend))
+                        self.sline.append(tosend)
+                        self.cline.append(len(tosend))
 
                 # Anything to receive?
                 if self.serial.inWaiting() or tosend is None:
                     line = str(self.serial.readline().decode("ascii", "ignore")).strip()
 
-                    self.parseReceived(line, cline, sline)
+                    self.parseReceived(line, self.cline, self.sline)
 
                 # Received external message to stop
                 if self._stop:
@@ -771,8 +775,8 @@ class Sender:
                         # more to execute, so the main loop ends it (#642)
                         self._runLines = 0
 
-                if tosend is not None and sum(cline) < RX_BUFFER_SIZE:
-                    self._sumcline = sum(cline)
+                if tosend is not None and sum(self.cline) < RX_BUFFER_SIZE:
+                    self._sumcline = sum(self.cline)
                     if self.mcontrol.gcode_case > 0:
                         tosend = tosend.upper()
                     if self.mcontrol.gcode_case < 0:

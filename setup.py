@@ -16,13 +16,13 @@ with open("README.md") as fh:
 about = runpy.run_path("bCNC/_version.py")
 
 setup(
-    name="bCNC",
+    name="eswin-bcnc",
     version=about["__version__"],
     license="GPL-2.0-only",
     description="Swiss army knife for all your CNC/g-code needs",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    packages=find_namespace_packages(),
+    packages=find_namespace_packages(include=["bCNC", "bCNC.*"]),
     author=about["__author__"],
     author_email=about["__email__"],
     url=about["__www__"],
@@ -55,7 +55,8 @@ setup(
     ],
     entry_points={
         "console_scripts": [
-            "bCNC = bCNC.__main__:main",
+            "ESWIN_bCNC = bCNC.__main__:main",
+            "ESWIN-bCNC = bCNC.__main__:main",
         ]
     },
     classifiers=[
