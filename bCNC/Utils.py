@@ -75,7 +75,7 @@ __platform_fingerprint__ = "({} py{}.{}.{})".format(
     sys.version_info.minor,
     sys.version_info.micro,
 )
-__title__ = f"{__prg__} {__full_version__} {__platform_fingerprint__}"
+__title__ = f"ESWIN bCNC {__full_version__} {__platform_fingerprint__}"
 
 iniSystem = os.path.join(prgpath, f"{__prg__}.ini")
 iniUser = os.path.expanduser(f"~/.{__prg__}")

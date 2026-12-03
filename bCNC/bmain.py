@@ -2076,7 +2076,7 @@ class Application(Tk, Sender):
         else:
             self.setStatus(_("'{}' loaded").format(filename))
         self.title(
-            f"{Utils.__prg__} {Utils.__full_version__}: "
+            f"ESWIN bCNC {Utils.__full_version__}: "
             + f"{self.gcode.filename} {Utils.__platform_fingerprint__}"
         )
 
@@ -2085,7 +2085,7 @@ class Application(Tk, Sender):
         Sender.save(self, filename)
         self.setStatus(_("'{}' saved").format(filename))
         self.title(
-            f"{Utils.__prg__} {Utils.__full_version__}: "
+            f"ESWIN bCNC {Utils.__full_version__}: "
             + f"{self.gcode.filename} {Utils.__platform_fingerprint__}"
         )
 

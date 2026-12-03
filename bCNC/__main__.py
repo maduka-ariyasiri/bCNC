@@ -15,7 +15,7 @@ def usage(rc):
     import Utils
     wrt = sys.stdout.write
     wrt(
-        f"{Utils.__prg__} V{Utils.__full_version__} [{Utils.__date__}] "
+        f"ESWIN bCNC V{Utils.__full_version__} [{Utils.__date__}] "
         + f"{Utils.__platform_fingerprint__}\n"
     )
     wrt(f"{Utils.__author__} <{Utils.__email__}>\n\n")
@@ -209,9 +209,6 @@ def _main():
 
     if serial is None:
         application.showSerialError()
-
-    if Updates.need2Check():
-        application.checkUpdates()
 
     if run:
         application.run()
