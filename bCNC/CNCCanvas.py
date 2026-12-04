@@ -231,8 +231,14 @@ class CNCCanvas(GLCanvas):
         return (numpy.array(self.winfo_rgb(colorName)) * 255. / 65535.).astype(int)
     
 
+    def resetPixelFormatFlags(self):
+        """Set the RGBA and double-buffer flags that TkGL 1.2.1 fails to read on Windows; RGBA 0 crashes on Intel."""
+        if sys.platform == "win32":
+            self.configure(rgba=True, double=True)
+
     def __init__(self, master, app):
         super().__init__(master)
+        self.resetPixelFormatFlags()
         
         self.parentFrame : Frame = master
 
