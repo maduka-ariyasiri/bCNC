@@ -1,7 +1,12 @@
 """Gerber layers (e.g. KiCad copper or Edge.Cuts), needs shapely.
 
-Copper: merged copper outlines as a disabled reference block and,
-        with a tool diameter set, the isolation paths around them.
+Copper: merged copper outlines, enabled, for the CAM tools (e.g.
+        Profile), and isolation blocks, disabled, to enable the one to
+        mill: the Voronoi isolation (one cut halfway between each two
+        neighbouring pieces of copper, the rest left as copper, whatever
+        the tool, named with the widest tool that misses the copper)
+        and, with a tool diameter set, the isolation paths around the
+        copper.
         Merging needs shapely, which has no arcs: arcs are fitted back
         to the merged outlines, within ARC_FIT.
 Outline: the board outline drawn in the layer, its arcs kept as arcs.
@@ -17,6 +22,7 @@ from fileformats import FileFormat, FormatError, framed
 
 ARC_FIT = 0.005  # mm, how far a fitted arc may be from the merged outline
 LINE_FIT = 0.001  # mm, lines merged before fitting arcs
+VORONOI_MARGIN = 2.0  # mm, box around the copper, Voronoi cut ~halfway
 
 
 def point(xy, scale):
@@ -37,6 +43,16 @@ def polygonPaths(polygons, label, scale):
             if path:
                 path.directionSet(direction)
                 yield path
+
+
+def linePaths(lines, label, scale):
+    """Paths of shapely LineStrings with arcs fitted"""
+    for line in lines:
+        path = Path(label)
+        points = [point(xy, scale) for xy in line.coords]
+        path.extend(Segment(Segment.LINE, A, B)
+                    for A, B in zip(points, points[1:]) if A != B)
+        yield path.mergeLines(LINE_FIT * scale).arcFit(ARC_FIT * scale, 3)
 
 
 def contourPath(contour, label, scale):
@@ -78,6 +94,7 @@ class GerberFormat(FileFormat):
         name = os.path.splitext(os.path.basename(filename))[0]
         gcode.filename = ""
         scale = 1.0 / 25.4 if CNC.inch else 1.0
+        unit = "in" if CNC.inch else "mm"
 
         def add(paths, enable=True):
             paths = [p for p in paths if p]
@@ -91,10 +108,15 @@ class GerberFormat(FileFormat):
             else:
                 copper = layer.image()
                 add(polygonPaths(gerber.polygons(copper), f"{name} copper",
-                                 scale), enable=False)
+                                 scale))
+                lines = gerber.voronoi(copper, VORONOI_MARGIN)
+                widest = 2.0 * gerber.clearance(lines, copper) * scale
+                add(linePaths(lines, f"{name} voronoi max D{widest:.3g}{unit}",
+                              scale), enable=False)
                 diameter = CNC.vars["diameter"] / scale  # in mm
                 if diameter > 0.0:
                     add(polygonPaths(
                         gerber.polygons(copper.buffer(diameter / 2.0)),
-                        f"{name} isolation D{CNC.vars['diameter']:.4g}",
-                        scale))
+                        f"{name} isolation "
+                        f"D{CNC.vars['diameter']:.4g}{unit}", scale),
+                        enable=False)
