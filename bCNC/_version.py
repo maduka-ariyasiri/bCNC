@@ -24,7 +24,7 @@ __all__ = [
 
 __author__ = "Vasilis Vlachoudis"
 __email__ = "vvlachoudis@gmail.com"
-__version__ = "0.9.18rc1"
+__version__ = "1.0.3rc1"
 __date__ = "1 December 2026"
 
 
