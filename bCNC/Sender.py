@@ -28,6 +28,8 @@ import fileformats
 
 Utils.loadConfiguration()
 
+Utils.loadConfiguration()
+
 __author__ = "Vasilis Vlachoudis"
 __email__ = "vvlachoudis@gmail.com"
 
